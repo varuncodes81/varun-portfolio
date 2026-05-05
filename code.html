@@ -1,0 +1,488 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>VARUN M | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#a8e8ff",
+                        "on-background": "#d3e4fe",
+                        "outline": "#859398",
+                        "on-tertiary-fixed-variant": "#604100",
+                        "tertiary-fixed": "#ffdeae",
+                        "surface-container": "#102034",
+                        "on-secondary": "#3f008e",
+                        "on-primary": "#003642",
+                        "tertiary": "#ffd9a1",
+                        "secondary": "#d2bbff",
+                        "on-primary-fixed-variant": "#004e5f",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "surface-container-high": "#1b2b3f",
+                        "surface-tint": "#3cd7ff",
+                        "primary-fixed-dim": "#3cd7ff",
+                        "on-secondary-fixed": "#25005a",
+                        "on-primary-fixed": "#001f27",
+                        "on-tertiary": "#432c00",
+                        "tertiary-container": "#feb528",
+                        "on-tertiary-fixed": "#281900",
+                        "inverse-on-surface": "#213145",
+                        "surface-container-lowest": "#000f21",
+                        "error": "#ffb4ab",
+                        "outline-variant": "#3c494e",
+                        "secondary-fixed": "#eaddff",
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#bbc9cf",
+                        "on-secondary-container": "#c9aeff",
+                        "surface-variant": "#26364a",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffba3d",
+                        "surface-container-highest": "#26364a",
+                        "on-error": "#690005",
+                        "primary-fixed": "#b4ebff",
+                        "on-tertiary-container": "#6c4900",
+                        "primary-container": "#00d4ff",
+                        "secondary-container": "#6001d1",
+                        "on-primary-container": "#00586b",
+                        "surface": "#031427",
+                        "surface-container-low": "#0b1c30",
+                        "on-surface": "#d3e4fe",
+                        "inverse-primary": "#00677e",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "background": "#031427",
+                        "surface-dim": "#031427",
+                        "surface-bright": "#2a3a4f",
+                        "inverse-surface": "#d3e4fe"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "4rem",
+                        "stack-md": "1.5rem",
+                        "gutter": "2rem",
+                        "container-max": "1280px",
+                        "stack-sm": "0.5rem",
+                        "margin-page": "clamp(1rem, 5vw, 4rem)"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"],
+                        "h3": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h1": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "h2": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h3": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #d3e4fe;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(16, 32, 52, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border: 1px solid #00d4ff;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
+        }
+        .neon-gradient {
+            background: linear-gradient(135deg, #00d4ff 0%, #7c3aed 100%);
+        }
+        .glow-text:hover {
+            text-shadow: 0 0 8px rgba(168, 232, 255, 0.6);
+        }
+        .timeline-line {
+            background: repeating-linear-gradient(to bottom, #1e293b 0, #1e293b 8px, transparent 8px, transparent 16px);
+        }
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.15;
+        }
+    </style>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script type="text/javascript">
+    (function(){
+        emailjs.init("BEg2n8gCwOU-kGItL");
+    })();
+</script>
+</head>
+<body class="font-body-md">
+<!-- Background Blobs -->
+<div class="blob w-[500px] h-[500px] bg-primary-container top-[-100px] left-[-100px] rounded-full"></div>
+<div class="blob w-[600px] h-[600px] bg-secondary-container bottom-[-200px] right-[-100px] rounded-full"></div>
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-black/60 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500 font-label-caps">
+                VARUN M
+            </div>
+<div class="hidden md:flex items-center gap-8 font-label-caps uppercase tracking-widest text-sm">
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1" href="#hero">Hero</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#about">About</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#projects">Projects</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#education">Education</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-caps text-xs font-bold hover:scale-95 transition-transform" href="https://drive.google.com/file/d/1A5Rq1rbQX3A9nlNlilggTS_mkumLxwyc/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    Resume
+                </a>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8">
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center items-center text-center pt-20" id="hero">
+<div class="inline-block px-4 py-1 mb-6 rounded-full border border-primary/20 bg-primary/5 text-primary font-label-caps text-xs">
+                AVAILABLE FOR NEW OPPORTUNITIES
+            </div>
+<h1 class="font-h1 text-h1 mb-6 text-on-background max-w-5xl">
+                AI Developer | Web Engineer | <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-container to-secondary">Problem Solver</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                Building intelligent systems and scalable web applications that solve real-world problems through data-driven innovation.
+            </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<a class="neon-gradient text-white px-10 py-4 rounded-xl font-h3 text-body-md flex items-center gap-2 shadow-[0_0_20px_rgba(0,212,255,0.3)] hover:shadow-[0_0_30px_rgba(0,212,255,0.5)] transition-all" href="#projects">
+                    View Projects <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="glass-card text-white px-10 py-4 rounded-xl font-h3 text-body-md flex items-center gap-2" href="https://drive.google.com/uc?export=download&id=1A5Rq1rbQX3A9nlNlilggTS_mkumLxwyc" target="_blank" rel="noopener noreferrer">
+                    Download Resume <span class="material-symbols-outlined">download</span>
+</a>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-stack-lg" id="about">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary-container to-secondary rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+<div class="relative glass-card aspect-square rounded-2xl overflow-hidden">
+<img alt="Varun M Portrait" class="w-full h-full object-cover" data-alt="A cinematic, high-contrast portrait of a young professional male developer in a dark studio setting. He wears a sleek black turtleneck, and his face is partially illuminated by sharp, neon blue and deep purple rim lighting, reflecting a high-tech terminal vibe. The background is a pitch-black void with subtle, floating digital particles and a soft frosted glass aesthetic." src="myphoto.jpeg">
+</div>
+</div>
+<div>
+<h2 class="font-h2 text-h2 mb-6 text-on-background">About Me</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Hi I am Varun and&nbsp;I am an AI student passionate&nbsp;about intelligent systems, automation, data analysis, and advanced applications like Natural Language Processing and computer vision. My goal is to bridge the gap between complex algorithms and user-centric software.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">neurology</span>
+</div>
+<div>
+<h4 class="font-h3 text-body-md text-on-background">AI &amp; ML Enthusiast</h4>
+<p class="text-sm text-on-surface-variant">Focusing on NLP and Computer Vision</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">code</span>
+</div>
+<div>
+<h4 class="font-h3 text-body-md text-on-background">Full Stack Developer</h4>
+<p class="text-sm text-on-surface-variant">MERN Stack specialist</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h4 class="font-h3 text-body-md text-on-background">Problem Solver</h4>
+<p class="text-sm text-on-surface-variant">Analytical thinker and rapid learner</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tech Stack -->
+<section class="py-stack-lg">
+<h2 class="font-h2 text-h2 mb-12 text-center text-on-background">Technical Arsenal</h2>
+<div class="grid md:grid-cols-4 gap-6">
+<!-- Languages -->
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="font-label-caps text-primary-container mb-4">LANGUAGES</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Python</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Java</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">C</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">SQL</span>
+</div>
+</div>
+<!-- Web -->
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="font-label-caps text-secondary mb-4">WEB TECH</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">React</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Node.js</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Express</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">MongoDB</span>
+</div>
+</div>
+<!-- Frameworks -->
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="font-label-caps text-tertiary mb-4">AI &amp; ML</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">TensorFlow</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Scikit-learn</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">OpenCV</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">NumPy</span>
+</div>
+</div>
+<!-- Tools -->
+<div class="glass-card p-6 rounded-2xl">
+<h3 class="font-label-caps text-outline mb-4">DESIGN &amp; TOOLS</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">VS Code</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Photoshop</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Canva</span>
+<span class="bg-surface-container-high px-3 py-1 rounded-full text-xs text-on-surface-variant">Git</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects -->
+<section class="py-stack-lg" id="projects">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-h2 text-h2 text-on-background">Featured Work</h2>
+<p class="text-on-surface-variant">Showcasing intelligence through code</p>
+</div>
+<div class="hidden md:block">
+<span class="font-label-caps text-primary-container text-xs">SELECTED PROJECTS / 03</span>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Parkinson’s Disease Prediction" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A futuristic medical visualization of neural pathways in the brain, glowing with a bioluminescent neon blue light against a deep black backdrop. The scene is rendered in high-definition 3D, showing intricate data connections and nodes that symbolize machine learning analysis. The atmosphere is clinical and advanced, featuring a tech-forward aesthetic with subtle glassmorphic overlays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqOmQBQPE5nMVv3HwPvwkV9QK1kkYYMDefoWkl84XlpfnYRVcaOgdlTQsrwCYWi6CyzbkdGwOGf2qPgSemNZ8Bm1IkrTQ5SefvUjUHsByjP3UdTeRmpa1EkEpWbhwB5oboCxhWveFv_n9-B3neGdRzW9IEsdM3vX4Yb6VRqLmsdYtQJtPlFOoCWz1EXWtZnzuL1kwsEdkXTvQnCpsAZV42-AnRMqGNOGilO9Ky_QHFaNZakPoQdB59MwkixZo-xOSDe2AUpVEsvMoF">
+</div>
+<div class="p-8">
+<h3 class="font-h3 text-body-lg text-on-background mb-2">Parkinson's Prediction</h3>
+<p class="text-sm text-on-surface-variant mb-6 line-clamp-3">Machine learning diagnostic tool leveraging Scikit-learn to identify early indicators of Parkinson's with high precision.</p>
+<div class="flex gap-2 mb-6">
+<span class="text-[10px] font-label-caps border border-primary-container/30 px-2 py-0.5 rounded text-primary-container">PYTHON</span>
+<span class="text-[10px] font-label-caps border border-primary-container/30 px-2 py-0.5 rounded text-primary-container">ML</span>
+</div>
+<div class="flex justify-between items-center">
+<a class="text-sm font-label-caps text-primary-container flex items-center gap-1 hover:gap-2 transition-all" href="https://github.com/varuncodes81" target="_blank">
+                                VIEW CODE <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+<a class="text-on-surface-variant hover:text-white" href="https://github.com/varuncodes81" target="_blank">
+<span class="material-symbols-outlined">code</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Skin Disease Prediction" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A macro digital representation of skin cells being scanned by a geometric laser grid. The aesthetic is extremely high-tech, using a palette of deep violet and electric blue. Transparent data windows float over the image, showing CNN classification patterns and neural network layers. The lighting is moody and focused, emphasizing precision and medical innovation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClTaTxut1JikXlpXJx-dHzJVsWuJXTonMZHAomQ66pDjd52K2SLJRh7ZpEik7giWwjGgd6akcF58VN3N97gmQKiAcMlEREEEJrkvuWCDilEZpjRLXwB14-NE0oJtriZn4-FNKPX5bYvx_c0EJxSYzLK6xh3S_iTy6g9F3SEQcl8uWLk9fWHmDvSeXjXpzsrriZDYUjD9tkXgH0OQNjrXgBvbne-Cff-ki7uwPbLyMmOPl0MJWvi5v8lQJeOw-Ra3JxWiYTjP5REfdZ">
+</div>
+<div class="p-8">
+<h3 class="font-h3 text-body-lg text-on-background mb-2">Skin Disease Classification</h3>
+<p class="text-sm text-on-surface-variant mb-6 line-clamp-3">Computer Vision project using CNNs and TensorFlow to classify dermatological conditions with automated preprocessing.</p>
+<div class="flex gap-2 mb-6">
+<span class="text-[10px] font-label-caps border border-secondary/30 px-2 py-0.5 rounded text-secondary">TENSORFLOW</span>
+<span class="text-[10px] font-label-caps border border-secondary/30 px-2 py-0.5 rounded text-secondary">CV</span>
+</div>
+<div class="flex justify-between items-center">
+<a class="text-sm font-label-caps text-secondary flex items-center gap-1 hover:gap-2 transition-all" href="https://github.com/varuncodes81" target="_blank">
+                                VIEW CODE <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+<a class="text-on-surface-variant hover:text-white" href="https://github.com/varuncodes81" target="_blank">
+<span class="material-symbols-outlined">code</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="glass-card rounded-2xl overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Medicare HMS" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A sleek, modern dashboard interface for a hospital management system. The screen is rendered with high-end glassmorphism, showing clean typography, vibrant data charts, and soft blue gradients. The surrounding environment is a minimalist, tech-focused workspace with cool, ambient lighting. The overall feel is one of efficiency, reliability, and professional software engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVOii8rSj7AzXMGmaXaUEUXHoFa2vOv2ynXhL1Fgk9DHSM8MwRj049X1C3Iz7G0G6QY1oFzCrwjA0vCpLjFjPgMi2tUbbbW6476iJcUCnsVx7I2HHLPJbmX6MytJcxj_OXWyZCyqvjgQq5aEucc4L_63Iev8h7m8pPozS_yyxQvRjaRhXBLGIQhGDMB4yWnhXCMELjNOpOvYAbCvBoTCLevxu5nSHFDhW4HKR0ZDK3X9zzwzqhjrIU7fTpWZE8Z_IEcS9qgr-Jnolw">
+</div>
+<div class="p-8">
+<h3 class="font-h3 text-body-lg text-on-background mb-2">Medicare HMS</h3>
+<p class="text-sm text-on-surface-variant mb-6 line-clamp-3">Comprehensive MERN stack Hospital Management System featuring appointment booking, records, and prescriptions.</p>
+<div class="flex gap-2 mb-6">
+<span class="text-[10px] font-label-caps border border-tertiary/30 px-2 py-0.5 rounded text-tertiary">MERN</span>
+<span class="text-[10px] font-label-caps border border-tertiary/30 px-2 py-0.5 rounded text-tertiary">FULL STACK</span>
+</div>
+<div class="flex justify-between items-center">
+<a class="text-sm font-label-caps text-tertiary flex items-center gap-1 hover:gap-2 transition-all" href="https://github.com/varuncodes81" target="_blank">
+                                VIEW CODE <span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+<a class="text-on-surface-variant hover:text-white" href="https://github.com/varuncodes81" target="_blank">
+<span class="material-symbols-outlined">code</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Education & Certifications -->
+<section class="py-stack-lg" id="education">
+<div class="grid md:grid-cols-2 gap-16">
+<!-- Timeline -->
+<div>
+<h2 class="font-h2 text-h2 mb-12 text-on-background">Education</h2>
+<div class="relative pl-8 border-l-2">
+<div class="mb-12 relative">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary-container shadow-[0_0_10px_#00d4ff]"></div>
+<span class="font-label-caps text-primary-container text-xs">2023 – 2027</span>
+<h3 class="font-h3 text-body-lg text-on-background mt-2">B.E. AI &amp; Data Science</h3>
+<p class="text-on-surface-variant font-medium">Kongu Engineering College</p>
+<div class="mt-2 inline-block px-3 py-1 rounded bg-primary/10 text-primary text-xs border border-primary/20">CGPA: 7.58</div>
+</div>
+<div class="relative">
+<div class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-slate-800"></div>
+<span class="font-label-caps text-slate-500 text-xs">2021 – 2023</span>
+<h3 class="font-h3 text-body-lg text-on-background mt-2">Higher Secondary Education</h3>
+<p class="text-on-surface-variant font-medium">S.V.N Matric Hr Sec School</p>
+<div class="mt-2 inline-block px-3 py-1 rounded bg-slate-800/50 text-slate-400 text-xs border border-slate-700">HSC: 72%</div>
+</div>
+</div>
+</div>
+<!-- Certs & Leadership -->
+<div>
+<h2 class="font-h2 text-h2 mb-12 text-on-background">Achievements</h2>
+<div class="space-y-6">
+<div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-3xl">verified</span>
+<div>
+<h3 class="font-h3 text-body-md text-on-background">Oracle APEX Cloud Developer</h3>
+<p class="text-sm text-on-surface-variant">Certified Professional certification for enterprise-grade low-code applications.</p>
+</div>
+</div>
+<div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary text-3xl">groups</span>
+<div>
+<h3 class="font-h3 text-body-md text-on-background">Creative &amp; Executive Leadership</h3>
+<p class="text-sm text-on-surface-variant">Executive Member at CSI and Ravi Varma Creative Club, organizing tech events and workshops.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact -->
+<section class="py-stack-lg" id="contact">
+<div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8">
+<span class="material-symbols-outlined text-white/5 text-[120px] rotate-12">send</span>
+</div>
+<div class="relative z-10 grid md:grid-cols-2 gap-12">
+<div>
+<h2 class="font-h2 text-h2 text-on-background mb-4">Let's Build Something <span class="text-primary-container">Extraordinary</span></h2>
+<p class="text-on-surface-variant mb-12">Have a project in mind or just want to chat about AI? Feel free to reach out. I'm always open to discussing new opportunities.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-all">
+<span class="material-symbols-outlined text-sm">mail</span>
+</div>
+<span class="font-body-md text-on-background">mrvarun738@gmail.com</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-black transition-all">
+<span class="material-symbols-outlined text-sm">call</span>
+</div>
+<span class="font-body-md text-on-background">+91 9865294842</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary group-hover:bg-tertiary group-hover:text-black transition-all">
+<span class="material-symbols-outlined text-sm">location_on</span>
+</div>
+<span class="font-body-md text-on-background">Erode, Tamil Nadu, India</span>
+</div>
+</div>
+</div>
+<form class="space-y-4" id="contact-form" onsubmit="sendEmail(event)">
+<div class="grid grid-cols-2 gap-4">
+<input id="from_name" class="bg-black/50 border border-slate-800 rounded-xl px-4 py-3 focus:border-primary-container focus:ring-0 transition-all text-sm outline-none" placeholder="Name" type="text" required>
+<input id="from_email" class="bg-black/50 border border-slate-800 rounded-xl px-4 py-3 focus:border-primary-container focus:ring-0 transition-all text-sm outline-none" placeholder="Email" type="email" required>
+</div>
+<input id="subject" class="w-full bg-black/50 border border-slate-800 rounded-xl px-4 py-3 focus:border-primary-container focus:ring-0 transition-all text-sm outline-none" placeholder="Subject" type="text" required>
+<textarea id="message" class="w-full bg-black/50 border border-slate-800 rounded-xl px-4 py-3 focus:border-primary-container focus:ring-0 transition-all text-sm outline-none" placeholder="Your Message" rows="4" required></textarea>
+<button type="submit" class="w-full neon-gradient text-white py-4 rounded-xl font-label-caps tracking-widest text-sm hover:scale-[0.98] transition-transform">
+                            SEND MESSAGE
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-900 bg-black">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<div class="font-body-md font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-container to-secondary">
+                VARUN M
+            </div>
+<p class="font-['Inter'] text-xs tracking-tight text-slate-500">
+                © 2024 VARUN M. BUILT WITH PRECISION.
+            </p>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-cyan-400 transition-colors font-label-caps text-xs" href="#">GitHub</a>
+<a class="text-slate-500 hover:text-cyan-400 transition-colors font-label-caps text-xs" href="#">LinkedIn</a>
+<a class="text-slate-500 hover:text-cyan-400 transition-colors font-label-caps text-xs" href="#">LeetCode</a>
+<a class="text-slate-500 hover:text-cyan-400 transition-colors font-label-caps text-xs" href="#">Email</a>
+</div>
+</div>
+</footer>
+<!-- Scroll Progress Bar -->
+<div class="fixed top-0 left-0 h-1 bg-gradient-to-r from-primary-container to-secondary z-[60]" id="scroll-progress" style="width: 0%"></div>
+<script>
+    function sendEmail(event) {
+        event.preventDefault();
+
+        const serviceID = 'service_tpowncn';
+        const templateID = 'template_xo759d4';
+
+        emailjs.sendForm(serviceID, templateID, '#contact-form')
+            .then(() => {
+                alert('Message sent successfully!');
+                document.getElementById('contact-form').reset();
+            }, (err) => {
+                alert('Failed to send message. Please try again.');
+                console.error('EmailJS error:', err);
+            });
+    }
+</script>
+<script>
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("scroll-progress").style.width = scrolled + "%";
+        };
+    </script>
+
+
+</body></html>
